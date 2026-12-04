@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-2.5.2-a855f7?style=for-the-badge" alt="Version 2.5.2" />
+  <img src="https://img.shields.io/badge/Version-2.5.3-a855f7?style=for-the-badge" alt="Version 2.5.3" />
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-6d28d9?style=for-the-badge" alt="Windows 10/11" />
   <img src="https://img.shields.io/badge/Cost-Free%20%E2%80%A2%20No%20Ads-c084fc?style=for-the-badge" alt="Free" />
 </p>
@@ -32,7 +32,7 @@
 ## Download & Installation (Windows)
 
 1. Go to the **[Releases](https://github.com/tsukiziro/tsuki-music/releases)** page of this repository.
-2. Download **`TsukiMusic_Setup_2.5.2.exe`** (recommended Windows installer) or **`TsukiMusic.exe`** (standalone portable executable).
+2. Download **`TsukiMusic_Setup_2.5.3.exe`** (recommended Windows installer) or **`TsukiMusic.exe`** (standalone portable executable).
 3. Run the installer and launch **Tsuki Music** from your Start Menu or Desktop shortcut.
 
 ---
